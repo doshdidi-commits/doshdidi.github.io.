@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Френдзона</title>
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #44245f, #171329 70%);
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      padding: 0 1rem;
+      width: max-content;
+      justify-self: start;
+      white-space: nowrap;
+      color: #fff;
+      font-size: clamp(2rem, 8vw, 5rem);
+      text-align: center;
+      text-shadow: 0 0 10px #ff71ce, 0 0 25px #ff71ce, 0 0 50px #9d5cff;
+      animation: marquee 10s linear infinite, glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(100vw); }
+      to { transform: translateX(-100%); }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff71ce, 0 0 25px #ff71ce, 0 0 50px #9d5cff; }
+      to { text-shadow: 0 0 18px #ffb3e6, 0 0 35px #ff71ce, 0 0 70px #9d5cff; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      h1 {
+        justify-self: center;
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Группа Френдзона — лучшая!</h1>
+</body>
+</html>
